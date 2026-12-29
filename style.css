@@ -1,6 +1,7 @@
 body{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background:linear-gradient(to bottom right, #1e3c72, #2a5298);
+    *{ box-sizing: border-box; }
     color: #fff;
     display: flex;
     justify-content: center;
@@ -82,9 +83,11 @@ h1 {
     font-size: 1.5em;
     font-weight: bold;
     color: #C77DFF;
-    display: none;
+    display: block;
+    visibility: hidden;
 }
 
 .next-clue:hover + .escape-code{
+    visibility: visible;
     display: block; /*Final escape revealed*/
 }
